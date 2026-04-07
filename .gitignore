@@ -14,29 +14,3 @@ __pycache__/
 .idea/
 *.swp
 *.swo
-
-# Result/test images (exclude these)
-*-result*.png
-*result*.png
-*-result*.jpg
-test_*.png
-*_MASK*.png
-*_MASK_PREVIEW.png
-
-# Trash/temporary files
-pillow-result.png--show-mask
-wave_test.png
-outdoor-pillow.jpg
-rajeevsir.jpeg
-sweatShirt.png
-*.jpeg
-
-# Product images (these should be tracked individually, only image{n}.png)
-bottle.png
-clock.png
-frame.png
-mug.png
-totebag.png
-tshirt.png
-image*r.png
-image22.png
